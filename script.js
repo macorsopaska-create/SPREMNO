@@ -91,7 +91,7 @@ $("#clickButton").click(function () {
         window.location.href = "https://1.hu01trckingmic.com/click?pid=210&offer_id=588&&sub2=TookLush&l=1708528476";
     }
     if (countryCode === 'DE' || countryCode === 'LU' || countryCode === 'GR' || countryCode === 'IT') {
-        window.location.href = "https://lgfmoney.g2afse.com/sl?id=5f95e983127bd6bcbd271fd2&pid=154&sub1=cile&sub2=TookLush"; //LGF
+        window.location.href = "https://www.ds88trk.com/3LPDKC1/89QWMRW/?sub2=TookLush&sub5=TookLush"; //LGF
     }
     else if (countryCode === 'HR') {
         window.location.href = "https://lgfmoney.g2afse.com/sl?id=5f95e983127bd6bcbd271fd2&pid=154&sub1=kiha&sub2=TookLush"; //LGF
@@ -100,7 +100,7 @@ $("#clickButton").click(function () {
                 window.location.href = "https://lgfmoney.g2afse.com/sl?id=5f95e983127bd6bcbd271fd2&pid=154&sub1=gvg24&sub2=TookLush"; //LGF
             }
     else if (countryCode === 'BE' || countryCode === 'SE' || countryCode === 'PT') {
-        window.location.href = "https://lgfmoney.g2afse.com/sl?id=5f95e983127bd6bcbd271fd2&pid=154&sub1=bgd23&sub2=TookLush"; //LGF
+        window.location.href = "https://www.ds88trk.com/3LPDKC1/89PHR39/?sub2=TookLush&sub5=TookLush"; //LGF
     }
     else if (  countryCode === 'CH' ||
         countryCode === 'CA' || countryCode === 'DK' || countryCode === 'FI'  || countryCode === 'NO'
